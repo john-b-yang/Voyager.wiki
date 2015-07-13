@@ -27,11 +27,13 @@ External Services:
 * For the map: Google Maps / Apple Maps / Waze API
 * For Core Data: Either Realm or Core Data (Depends on how many relationships)
 * Debating whether Parse is really necessary
+
 Screens: 4 Total
 * Home Screen (initial view controller): Displays all routes, similar formatting to MakeSchool Notes
 * Create / Edit Path Page: Make Changes to OR Create Path
 * Path Info Page: Displays information of each Path (time, distance, step-by-step direction)
 * Maps Page: Displaying entire path, provides option for navigation
+
 View/View Controllers/Classes
 Data Models
 
