@@ -39,21 +39,6 @@ View/View Controllers/Classes
 Data Models
 
 # < MVP Milestones >
-Week 3
-Finish Basic User Interface
-Be able to save user input (adding in Realm / Core Data)
-Allow editing of saved paths
+July 15 - 17:
 
-Week 4
-Implement Apple Maps functionality
-Be able to translate user input information into Map terminology
-Display a map
 
-Week 5
-Be able to transfer the route to the map
-Enable Navigation
-
-Adding Features Onwards
-Week 6
-Week 7
-Week 8
