@@ -45,23 +45,23 @@ July 15 - 17:
 
 July 20 - 24:
 THEME: Data Persistence
-Import, install Realm framework
-Create, implement data models relative to Paths (similar to goal of previous week)
-Successfully display this information in a designated "Path Description" view controller
-Update the save screen so that users are capable of selecting saved paths
-Stretch - Beginning to work on Navigation
+* Import, install Realm framework
+* Create, implement data models relative to Paths (similar to goal of previous week)
+* Successfully display this information in a designated "Path Description" view controller
+* Update the save screen so that users are capable of selecting saved paths
+* Stretch - Beginning to work on Navigation
 
 July 27 - 31:
 THEME: Navigation
-Translation data model elements into a route
-Determining and implementing user interface for navigation
-Making the navigation work
+* Translation data model elements into a route
+* Determining and implementing user interface for navigation
+* Making the navigation work
 
 THEME: FEATURES
 August 3 - 7:
-Sharing maps
-Building an account / login
+* Sharing maps
+* Building an account / login
 
 August 10 - 14:
-Shifting from local save to Parse based, server memory
+* Shifting from local save to Parse based, server memory
 
