@@ -63,6 +63,7 @@ August 3 - 7:
 * Building an account / login
 * Allowing users to set day / time frame schedule + Categorization of Maps
 * Sends notifications when time comes
+* Gray out Save button when creating new path before user enters info in all data fields.
 
 August 10 - 14:
 * Shifting from local save to Parse based, server memory
