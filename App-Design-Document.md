@@ -39,7 +39,7 @@ View/View Controllers/Classes
 Data Models
 
 # < MVP Milestones >
-July 15 - 17:
+July 15 - 17: All Completed
 * Finish Autocomplete Function
 * Create, implement data model for a "Path" along with other classes 
 
