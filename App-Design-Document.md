@@ -61,7 +61,10 @@ THEME: FEATURES
 August 3 - 7:
 * Sharing maps
 * Building an account / login
+* Allowing users to set day / time frame schedule + Categorization of Maps
+* Sends notifications when time comes
 
 August 10 - 14:
 * Shifting from local save to Parse based, server memory
+* Implement Settings: Allow user to switch between time-efficient vs. distance efficient mapping
 
