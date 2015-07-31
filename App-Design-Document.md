@@ -44,7 +44,7 @@ July 15 - 17: All Completed
 * Create, implement data model for a "Path" along with other classes 
 
 July 20 - 24:
-THEME: Data Persistence
+THEME: Data Persistence - Completed
 * Import, install Realm framework
 * Create, implement data models relative to Paths (similar to goal of previous week)
 * Successfully display this information in a designated "Path Description" view controller
