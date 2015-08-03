@@ -31,8 +31,10 @@ External Services:
 Screens: 4 Total
 * Home Screen (initial view controller): Displays all routes, similar formatting to MakeSchool Notes
 * Create / Edit Path Page: Make Changes to OR Create Path
-* Path Info Page: Displays information of each Path (time, distance, step-by-step direction)
-* Maps Page: Displaying entire path, provides option for navigation
+* Segmented View Control: 
+a. Path Info Page: Displays information of each Path (time, distance, step-by-step direction)
+b. Maps Page: Displaying entire path, provides option for navigation
+* Navigate Screen: Generally blank screen that allows user to voyage, redirects user to google maps / apple maps
 
 View/View Controllers/Classes
 
@@ -44,7 +46,7 @@ July 15 - 17: All Completed
 * Create, implement data model for a "Path" along with other classes 
 
 July 20 - 24:
-THEME: Data Persistence - Completed
+THEME: Data Persistence** - Completed**
 * Import, install Realm framework
 * Create, implement data models relative to Paths (similar to goal of previous week)
 * Successfully display this information in a designated "Path Description" view controller
@@ -52,7 +54,7 @@ THEME: Data Persistence - Completed
 * Stretch - Beginning to work on Navigation
 
 July 27 - 31:
-THEME: Navigation
+THEME: Navigation** - Completed**
 * Translation data model elements into a route
 * Determining and implementing user interface for navigation
 * Making the navigation work
@@ -61,9 +63,11 @@ THEME: FEATURES
 August 3 - 7:
 * Sharing maps
 * Building an account / login
-* Allowing users to set day / time frame schedule + Categorization of Maps
+* Allowing users to set day / time frame schedule + Categorization of Maps + Search Bar
 * Sends notifications when time comes
 * Gray out Save button when creating new path before user enters info in all data fields.
+* Error Handling  - If there's no route between two points
+* Current Location?
 
 August 10 - 14:
 * Shifting from local save to Parse based, server memory
